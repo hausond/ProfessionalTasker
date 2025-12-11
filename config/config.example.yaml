@@ -1,0 +1,7 @@
+env: "local"
+database:
+  user: "name_of_db"
+  password: "password_of_db"
+  host: "localhost"
+  port: 5432
+  db_name: "db_name"
